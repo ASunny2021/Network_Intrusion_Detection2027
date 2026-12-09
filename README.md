@@ -3,7 +3,7 @@
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ASunny2021/ids2025-ai-nids/blob/main/IDS2025_AI_NIDS.ipynb)
 
 Practical investigation for **Artificial Intelligence in Cyber Security, Part B** (University College Birmingham).
-*Author: your name, student ID*
+*Author: BABATUNDE S. ADELOWOTAN, student ID: ADE24225929*
 
 **Research question:** How effectively do supervised and unsupervised machine learning models detect malicious
 network flows in IDS2025, and how far does that performance hold for an attack family the model never saw during
